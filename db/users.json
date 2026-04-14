@@ -1,0 +1,32 @@
+{
+  "7552e1065f1944cbbbc8368088e6ea46": {
+    "xp": 50,
+    "streak": 1,
+    "total_logs": 1,
+    "last_log_date": "2026-04-14",
+    "badges": [
+      "first_step"
+    ],
+    "habit_counts": {
+      "workout": 1
+    }
+  },
+  "b774f9b5d0cd4ddc8cc92cba9791a164": {
+    "xp": 190,
+    "streak": 1,
+    "total_logs": 6,
+    "last_log_date": "2026-04-14",
+    "badges": [
+      "first_step",
+      "centurion"
+    ],
+    "habit_counts": {
+      "workout": 1,
+      "read": 1,
+      "meditated": 1,
+      "water": 1,
+      "slept": 1,
+      "journaling": 1
+    }
+  }
+}

@@ -1,0 +1,23 @@
+version: "3.1"
+
+stories:
+  - story: log habit then check score
+    steps:
+      - intent: log_habit
+      - action: action_log_habit
+      - intent: check_score
+      - action: action_check_score
+
+  - story: check leaderboard after logging
+    steps:
+      - intent: log_habit
+      - action: action_log_habit
+      - intent: check_leaderboard
+      - action: action_check_leaderboard
+
+  - story: check badges after logging
+    steps:
+      - intent: log_habit
+      - action: action_log_habit
+      - intent: check_badges
+      - action: action_check_badges

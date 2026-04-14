@@ -1,0 +1,40 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - log_habit
+  - check_score
+  - check_leaderboard
+  - check_badges
+
+entities:
+  - habit
+
+slots:
+  habit:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: habit
+  username:
+    type: text
+    mappings:
+      - type: custom
+
+responses:
+  utter_goodbye:
+    - text: "See you tomorrow! Keep the streak alive! 🔥"
+  utter_unknown:
+    - text: "Hmm, I didn't catch that. Try saying 'I did my workout' or 'show my score'."
+
+actions:
+  - action_log_habit
+  - action_check_score
+  - action_check_leaderboard
+  - action_check_badges
+  - action_greet_user
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

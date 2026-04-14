@@ -1,0 +1,75 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hi
+      - hello
+      - hey
+      - good morning
+      - what's up
+      - howdy
+      - start
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you
+      - later
+      - cya
+      - good night
+
+  - intent: log_habit
+    examples: |
+      - I did my [workout](habit)
+      - I [exercised](habit) today
+      - completed my [exercise](habit)
+      - I [read](habit) today
+      - finished [reading](habit)
+      - did some [meditation](habit)
+      - I [meditated](habit)
+      - drank my [water](habit)
+      - hit my [water](habit) goal
+      - I [slept](habit) well
+      - got good [sleep](habit)
+      - did [yoga](habit)
+      - went for a [run](habit)
+      - I [ran](habit) today
+      - did my [journaling](habit)
+      - finished [journaling](habit)
+      - I [stretched](habit)
+      - did [pushups](habit)
+      - finished my [exercise](habit)
+      - completed [meditation](habit)
+      - logged my [water](habit)
+
+  - intent: check_score
+    examples: |
+      - show my score
+      - what's my XP
+      - how many points do I have
+      - what level am I
+      - check my stats
+      - my progress
+      - show stats
+      - how am I doing
+
+  - intent: check_leaderboard
+    examples: |
+      - show leaderboard
+      - who's winning
+      - top players
+      - rankings
+      - show rankings
+      - leaderboard
+      - who is in the lead
+
+  - intent: check_badges
+    examples: |
+      - show my badges
+      - what badges do I have
+      - my achievements
+      - show achievements
+      - what have I earned
+      - my badges

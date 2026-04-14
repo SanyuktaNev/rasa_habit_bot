@@ -1,0 +1,32 @@
+version: "3.1"
+
+rules:
+  - rule: Greet user
+    steps:
+      - intent: greet
+      - action: action_greet_user
+
+  - rule: Say goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Log a habit
+    steps:
+      - intent: log_habit
+      - action: action_log_habit
+
+  - rule: Check score
+    steps:
+      - intent: check_score
+      - action: action_check_score
+
+  - rule: Check leaderboard
+    steps:
+      - intent: check_leaderboard
+      - action: action_check_leaderboard
+
+  - rule: Check badges
+    steps:
+      - intent: check_badges
+      - action: action_check_badges
